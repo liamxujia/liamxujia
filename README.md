@@ -14,5 +14,5 @@ I'm currently exploring how agents can reliably build, test, and maintain softwa
 
 I spent years working on mobile applications, live streaming, and React Native tooling.
 
-- [linke](https://github.com/liamxujia/linke) — An iOS live-streaming application.
+- [Linkee Studio](https://github.com/liamxujia/linkee-studio) — A SwiftUI rebuild of my [original iOS live-streaming app](https://github.com/liamxujia/linkee-studio/tree/v1.0.0).
 - [beatjs](https://github.com/beatjs) — React Native tooling and native integration.
