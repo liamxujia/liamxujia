@@ -10,9 +10,6 @@ I'm currently exploring how agents can reliably build, test, and maintain softwa
 
 [English](https://github.com/liamxujia/langgraph-go-harness#en) · [简体中文](https://github.com/liamxujia/langgraph-go-harness#zh)
 
-**Earlier work**
+**[Linkee Studio](https://github.com/liamxujia/linkee-studio)**
 
-I spent years working on mobile applications, live streaming, and React Native tooling.
-
-- [Linkee Studio](https://github.com/liamxujia/linkee-studio) — A SwiftUI rebuild of my [original iOS live-streaming app](https://github.com/liamxujia/linkee-studio/tree/v1.0.0).
-- [beatjs](https://github.com/beatjs) — React Native tooling and native integration.
+I'm building an open-source iPhone app in SwiftUI for creators who stream solo. The developer preview lets you switch between the front and rear cameras, mute your mic, and broadcast to your own RTMP or RTMPS server.
