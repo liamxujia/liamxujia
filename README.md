@@ -1,15 +1,11 @@
-### Hi, I'm Liam.
+### Hi, I'm Liam Xu.
 
-I build developer tools and infrastructure for AI agents.
+I build tools and infrastructure for coding agents. I also work on live video for iOS.
 
-I'm currently exploring how agents can reliably build, test, and maintain software.
+#### [LangGraph Go Harness](https://github.com/liamxujia/langgraph-go-harness)
 
-**Writing**
+A [technical series on DEV](https://dev.to/liamxujia/series/48692) about building a LangGraph-inspired agent harness in Go. It explains how the harness calls tools, tracks state, and uses a graph to decide which steps run next.
 
-[LangGraph Go Harness](https://github.com/liamxujia/langgraph-go-harness) — A hands-on series about building a reliable agent harness in Go, from tool execution to graph orchestration.
+#### [Linkee Studio](https://github.com/liamxujia/linkee-studio)
 
-[English](https://github.com/liamxujia/langgraph-go-harness#en) · [简体中文](https://github.com/liamxujia/langgraph-go-harness#zh)
-
-**[Linkee Studio](https://github.com/liamxujia/linkee-studio)**
-
-I'm building an open-source iPhone app in SwiftUI for creators who stream solo. The developer preview lets you switch between the front and rear cameras, mute your mic, and broadcast to your own RTMP or RTMPS server.
+An open-source iPhone livestreaming app built with SwiftUI. It lets you switch between the front and rear cameras, mute the microphone, and stream portrait video to an RTMP or RTMPS server.
